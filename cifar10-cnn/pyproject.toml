@@ -1,0 +1,31 @@
+[project]
+name = "cifar10-cnn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "keithz", email = "vuongtuankiet33@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+    "torch>=2.16.0",
+    "torchvision>=0.29.2",
+]
+
+[project.scripts]
+cifar10-cnn = "cifar10_cnn:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "ruff>=0.17.8",
+]
