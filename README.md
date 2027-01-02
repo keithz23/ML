@@ -24,19 +24,19 @@ The dataset is downloaded automatically by `torchvision.datasets.CIFAR10` into t
 
 This model uses multiple `3 x 3` convolution blocks, `torch.cat()` tensor connections, and two fully connected layers at the end of the network.
 
-![Model 1 architecture](../assets/model1.jpg)
+![Model 1 architecture](assets/model1.jpg)
 
 ### Model 2
 
 This model uses `5 x 5` convolution blocks, residual-style connections, and one fully connected output layer.
 
-![Model 2 architecture](../assets/model2.jpg)
+![Model 2 architecture](assets/model2.jpg)
 
 ### Model 3
 
 This model combines `3 x 3` and `5 x 5` kernels, three feature stages, pooling layers, and residual-style connections.
 
-![Model 3 architecture](../assets/model3.jpg)
+![Model 3 architecture](assets/model3.jpg)
 
 ## Requirements
 
